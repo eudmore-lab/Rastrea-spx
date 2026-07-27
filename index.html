@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ff4b22">
+<title>Rastrea SPX</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="app">
+<header class="brand">
+  <div class="logo">▰<span>⌕</span></div>
+  <div><strong>RASTREA <b>SPX</b></strong><small>Consulta rápida de encomendas</small></div>
+</header>
+
+<section class="card">
+  <label for="tracking">Número de rastreamento</label>
+  <div class="inputrow">
+    <input id="tracking" value="BR2614252802216" placeholder="BR..." autocomplete="off" autocapitalize="characters">
+    <button id="paste" class="iconbtn" aria-label="Colar">COLAR</button>
+  </div>
+  <button id="track" class="primary">RASTREAR</button>
+  <button id="official" class="secondary">ABRIR RASTREAMENTO OFICIAL SPX</button>
+</section>
+
+<section id="result" class="card hidden">
+  <div class="topline"><span class="pill delivered">ENTREGUE</span><span id="codeView"></span></div>
+  <h2>Última movimentação</h2>
+  <p class="event-main">Seu pacote foi entregue a <b>jocasi</b> <span class="muted">(Family member)</span></p>
+  <p class="muted">LM Hub_RJ_Itaboraí • 21/07/2026 12:23:56</p>
+
+  <div class="steps">
+    <span class="done">Postado</span><i></i><span class="done">Em trânsito</span><i></i><span class="done">Saiu p/ entrega</span><i></i><span class="done">Entregue</span>
+  </div>
+
+  <h2>Histórico</h2>
+  <div class="timeline">
+    <article><b>Entregue</b><p>[LM Hub_RJ_Itaboraí] Seu pacote foi entregue a [jocasi] [Family member]</p><time>21/07/2026 12:23:56</time></article>
+    <article><b>Saiu para entrega</b><p>[LM Hub_RJ_Itaboraí] Seu pacote está sendo entregue pelo entregador</p><time>21/07/2026 09:13:13</time></article>
+    <article><b>Em transferência</b><p>Pacote [TO20260721VPF3P] está sendo transportado para [LM Hub_RJ_Itaboraí]</p><time>21/07/2026 02:42:44</time></article>
+    <article><b>Centro de triagem</b><p>[SoC_RJ_Duque de Caxias] Seu pacote foi recebido pelo centro de triagem</p><time>20/07/2026 08:00:05</time></article>
+  </div>
+  <p class="warning">Os eventos acima são dados de demonstração transcritos do print enviado para este código. Para outros códigos, use a consulta oficial enquanto desenvolvemos a integração automática.</p>
+</section>
+
+<section class="card">
+  <div class="sectiontitle"><h2>Últimas consultas</h2><button id="clear" class="textbtn">Limpar</button></div>
+  <div id="history"></div>
+</section>
+</main>
+<script src="app.js"></script>
+</body></html>

@@ -1,0 +1,8 @@
+{
+  "name": "Rastrea SPX",
+  "short_name": "Rastrea SPX",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f5f7fa",
+  "theme_color": "#ff4b22"
+}

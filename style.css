@@ -1,0 +1,13 @@
+*{box-sizing:border-box} :root{--o:#ff4b22;--n:#172b4d;--m:#7d899b;--bg:#f5f7fa}
+body{margin:0;background:var(--bg);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--n)}
+.app{max-width:540px;margin:auto;min-height:100vh;padding:calc(18px + env(safe-area-inset-top)) 16px calc(30px + env(safe-area-inset-bottom))}
+.brand{display:flex;align-items:center;gap:12px;padding:10px 4px 22px}.brand strong{font-size:25px}.brand b{color:var(--o)}.brand small{display:block;color:var(--m);margin-top:3px}
+.logo{font-size:35px;color:var(--o);font-weight:900}.logo span{font-size:24px}
+.card{background:#fff;border:1px solid #e8ebf0;border-radius:20px;padding:17px;margin-bottom:15px;box-shadow:0 8px 24px #172b4d0d}
+label{display:block;font-weight:750;margin-bottom:9px}.inputrow{display:flex;gap:8px}input{min-width:0;flex:1;border:1px solid #d9dee7;border-radius:12px;padding:15px;font-size:17px;text-transform:uppercase}
+button{font:inherit;font-weight:750;border:0;border-radius:12px;cursor:pointer}.primary,.secondary{width:100%;padding:15px;margin-top:10px}.primary{background:var(--o);color:#fff}.secondary{background:#eef1f5;color:var(--n)}
+.iconbtn{padding:0 13px;background:#eef1f5;color:var(--n);font-size:12px}.hidden{display:none}.topline,.sectiontitle{display:flex;align-items:center;justify-content:space-between;gap:12px}.pill{font-size:12px;font-weight:800;padding:7px 10px;border-radius:999px}.delivered{background:#e9f8ee;color:#22954a}
+h2{font-size:19px;margin:20px 0 10px}.event-main{font-size:17px;line-height:1.45}.muted,time{color:var(--m)}.steps{display:flex;align-items:center;margin:22px 0 8px;font-size:10px;text-align:center}.steps span{width:23%}.steps i{height:3px;flex:1;background:#f3a28d}.done{color:var(--o);font-weight:750}
+.timeline{border-left:2px solid #e4e8ee;margin-left:7px;padding-left:20px}.timeline article{position:relative;padding:0 0 20px}.timeline article:before{content:"";position:absolute;width:11px;height:11px;border-radius:50%;background:var(--o);left:-26.5px;top:5px}.timeline p{margin:5px 0;line-height:1.4}.timeline time{font-size:13px}.warning{background:#fff6e8;border-radius:12px;padding:12px;font-size:12px;line-height:1.45;color:#725522}
+.textbtn{background:none;color:var(--o)}#history .row{padding:12px 0;border-bottom:1px solid #edf0f3;display:flex;justify-content:space-between;gap:10px}#history small{color:var(--m)}
+.empty{text-align:center;color:var(--m);padding:12px}
